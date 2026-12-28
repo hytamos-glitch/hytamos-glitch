@@ -16,10 +16,7 @@ I spent three months inside the data centers of the Nour I and Nour II solar pow
 
 ## What I bring
 
-<img src="assets/skill-security.svg" width="400" alt="Security: 6 of 6 attack scenarios detected in my lab. FortiGate, Splunk, Kali Linux, Nmap.">
-<img src="assets/skill-networks.svg" width="400" alt="Networks: 3 isolated zones, deny by default. VLAN, DMZ, IPsec VPN, DNS, DHCP.">
-<img src="assets/skill-cloud.svg" width="400" alt="Cloud and systems: under 2 minutes to restore a broken virtual machine. VMware ESXi, vCenter, Windows Server, Active Directory, Docker, Linux.">
-<img src="assets/skill-code.svg" width="400" alt="Code: more than 370 automated tests on Embauchi. Python, FastAPI, React, TypeScript, PostgreSQL.">
+<img src="assets/skill-security.svg" width="400" alt="Security: 6 of 6 attack scenarios detected in my lab. FortiGate, Splunk, Kali Linux, Nmap."> <img src="assets/skill-networks.svg" width="400" alt="Networks: 3 isolated zones, deny by default. VLAN, DMZ, IPsec VPN, DNS, DHCP."> <img src="assets/skill-cloud.svg" width="400" alt="Cloud and systems: under 2 minutes to restore a broken virtual machine. VMware ESXi, vCenter, Windows Server, Active Directory, Docker, Linux."> <img src="assets/skill-code.svg" width="400" alt="Code: more than 370 automated tests on Embauchi. Python, FastAPI, React, TypeScript, PostgreSQL.">
 
 <img src="assets/certs.svg" width="100%" alt="4 certifications: ANSSI SecNumacadémie, Fortinet Certified Fundamentals, Google Foundations of Cybersecurity, Cisco Network Support and Security. 3 languages: Arabic (native), French and English (professional).">
 
