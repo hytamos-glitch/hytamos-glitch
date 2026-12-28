@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 204" width="900" height="204" role="img" aria-label="I build. I test the limits. I repair. That is how I learn security.">
+<title>I build. I test the limits. I repair. That is how I learn security.</title>
+<style>text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#f5f5f8}.m{fill:#a9a9b8}.b{font-weight:700}.w{animation:w 6s infinite}@keyframes w{0%,30%{fill:#ff2a3d}36%,100%{fill:#f5f5f8}}.u{fill:#ff2a3d;transform-box:fill-box;transform-origin:left;animation:u 6s infinite}@keyframes u{0%{transform:scaleX(0)}30%{transform:scaleX(1);opacity:1}36%,100%{transform:scaleX(1);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.pk{opacity:0}}</style>
+<rect width="900" height="204" rx="18" fill="#08080d"/>
+<text class="b w" style="animation-delay:0s" x="44" y="94" font-size="46">I build.</text><rect class="u pk" style="animation-delay:0s" x="44" y="112" width="166" height="6" rx="3"/><text class="b w" style="animation-delay:2s" x="262" y="94" font-size="46">I test the limits.</text><rect class="u pk" style="animation-delay:2s" x="262" y="112" width="372" height="6" rx="3"/><text class="b w" style="animation-delay:4s" x="686" y="94" font-size="46">I repair.</text><rect class="u pk" style="animation-delay:4s" x="686" y="112" width="180" height="6" rx="3"/><text x="45" y="164" font-size="27" class="m" >That is how I learn security.</text>
+</svg>
