@@ -12,13 +12,24 @@ I spent three months inside the data centers of the Nour I and Nour II solar pow
 
 ## My path
 
-<img src="assets/route.svg" width="100%" alt="2024: high school diploma, Agdez. Then two internships at NOMAC data centers, Nour II and Nour I. 2026: DUT in Network Management and Security, EST Ouarzazate. Now: Bachelor in Networks, Cloud and Cybersecurity, EST Kelaat des Sraghna.">
+| | |
+|:--|:--|
+| **Now** | Bachelor in Networks, Cloud and Cybersecurity, EST Kelaat des Sraghna (2026 to 2027) |
+| **2026** | DUT in Network Management and Security, EST Ouarzazate |
+| **2 months** | Internship at NOMAC, Nour I data center: racks, level 1 support, cybersecurity |
+| **1 month** | Internship at NOMAC, Nour II data center: switches and access points |
+| **2024** | High school diploma in physics and chemistry, Agdez |
 
-## What I bring
+## What I work with
 
-<img src="assets/skill-security.svg" width="400" alt="Security: 6 of 6 attack scenarios detected in my lab. FortiGate, Splunk, Kali Linux, Nmap."> <img src="assets/skill-networks.svg" width="400" alt="Networks: 3 isolated zones, deny by default. VLAN, DMZ, IPsec VPN, DNS, DHCP."> <img src="assets/skill-cloud.svg" width="400" alt="Cloud and systems: under 2 minutes to restore a broken virtual machine. VMware ESXi, vCenter, Windows Server, Active Directory, Docker, Linux."> <img src="assets/skill-code.svg" width="400" alt="Code: more than 370 automated tests on Embauchi. Python, FastAPI, React, TypeScript, PostgreSQL.">
-
-<img src="assets/certs.svg" width="100%" alt="4 certifications: ANSSI SecNumacadémie, Fortinet Certified Fundamentals, Google Foundations of Cybersecurity, Cisco Network Support and Security. 3 languages: Arabic (native), French and English (professional).">
+| | |
+|:--|:--|
+| **Security** | FortiGate, Splunk, Kali Linux, Nmap |
+| **Networks** | VLAN, DMZ, IPsec VPN, DNS, DHCP |
+| **Cloud and systems** | VMware ESXi, vCenter, Windows Server, Active Directory, Docker, Linux |
+| **Code** | Python, FastAPI, React, TypeScript, PostgreSQL |
+| **Certifications** | ANSSI SecNumacadémie, Fortinet Certified Fundamentals, Google Foundations of Cybersecurity, Cisco Network Support and Security |
+| **Languages** | Arabic (native), French and English (professional) |
 
 ## Currently working on
 
